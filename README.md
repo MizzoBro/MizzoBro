@@ -1,16 +1,17 @@
-## Hi there 👋
+<h1>Hi there, I'm Madison! <br/><a href="https://github.com/MizzoBro">Programmer</a> <a href="https://www.youtube.com/c/joshmadakor"> and Artist</a></h1>
 
-<!--
-**MizzoBro/MizzoBro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h2>👨‍💻 Software Development Projects:</h2>
 
-Here are some ideas to get you started:
+- <b>Uhh workin on it</b>
+ 
+<h2>Some Art Works: </h2>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+<h2>Connect with me!</h2>
+
+[<img align="left" alt="JoshMadakor | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
+[<img align="left" alt="JoshMadakor | Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />][instagram]
+
+[instagram]: https://www.instagram.com/madisonmorgan07/
+[linkedin]: https://www.linkedin.com/in/madison-morgan-33a300335/
+
